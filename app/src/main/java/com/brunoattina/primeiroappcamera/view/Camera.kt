@@ -130,6 +130,6 @@ fun Camera(navController: NavController) {
             ) { Text("Acessar galeria")}
         }
     } else {
-        Text("Permissão da câmera negada")
+        Text("Permissão da câmera negada.")
     }
 }
